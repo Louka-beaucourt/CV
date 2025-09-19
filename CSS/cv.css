@@ -1,0 +1,122 @@
+/* Bordures */
+.border1 {
+    border-style: solid;
+    border-width: 1px;
+    border-color: grey;
+}
+
+/* Alignement à droite */
+.right1 {
+    text-align: right;
+}
+
+/* Image d'arrière-plan de l'en-tête */
+.image {
+    background-image: url("/image/header.jpg");
+    background-repeat: no-repeat;
+    background-size: min(2048px);
+    color: white;
+}
+
+/* Alignement à gauche */
+.left {
+    text-align: left;
+}
+
+/* Barre de navigation */
+.nav1 {
+    background-color: black;
+    height: 2%;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+    color: white;
+}
+
+/* Couleur de fond de la section */
+.color1 {
+    background-color: grey;
+}
+
+/* Pied de page */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Sections du CV */
+.section {
+    background-color: grey;
+    padding: 20px;
+    margin: 10px;
+    width: 45%;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* Liens blancs */
+.white {
+    color: white;
+    text-decoration: none;
+}
+
+/* Barre de navigation */
+nav {
+    text-align: left; /* Alignement à gauche */
+    height: 2%; /* Hauteur de la barre de navigation */
+    width: 100%; /* Largeur de 100% */
+    background-color: #333; /* Couleur de fond de la barre de navigation */
+}
+
+nav ul {
+    padding: 0; /* Pas de padding */
+    margin: 0; /* Pas de marge */
+    list-style-type: none; /* Retirer les puces de la liste */
+}
+
+nav li {
+    display: inline-block; /* Afficher les éléments de manière horizontale */
+    width: 10%; /* Largeur de chaque élément de la liste */
+}
+
+nav li a {
+    color: white; /* Couleur des liens */
+    text-decoration: none; /* Supprimer le soulignement des liens */
+    display: block; /* Pour que le lien prenne toute la hauteur du <li> */
+    padding: 10px 15px; /* Espacement autour du texte du lien */
+}
+
+nav li a:hover {
+    font-weight: bold; /* Le texte passe en gras au survol */
+}
+
+
+
+.competences {
+    order: -1;  /* Placer "Compétences" avant "Expériences" */
+    background-color: grey;
+    padding: 10px;
+    width: 45%;  /* Fixer la largeur pour la section Compétences */
+
+}
+
+article {
+    background-color: grey;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 48%;  /* Largeur de chaque article */
+}
+
+/* Section principale */
+section {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
